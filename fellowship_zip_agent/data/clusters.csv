@@ -1,0 +1,23 @@
+Cluster,Region,Members,Center_Lat,Center_Lon,Main_Areas,Eligible_Regions
+1,Philadelphia,11,39.9575,-75.1907,"19104, 19139, 19143",Philadelphia
+2,Philadelphia,11,39.978,-75.2518,"19151, 19131",Philadelphia
+3,Philadelphia,10,40.0477,-75.0708,"19149, 19111, 19152",Philadelphia
+4,Philadelphia,9,39.8966,-75.2334,"19153, 19142",Philadelphia
+5,Philadelphia,7,40.0467,-75.1626,"19144, 19119, 19126",Philadelphia
+6,Philadelphia,6,40.096,-75.038,19115,Philadelphia
+7,Philadelphia,5,40.0588,-75.012,"19114, 19136",Philadelphia
+8,Pennsylvania suburbs,25,39.9953,-75.2809,"Wynnewood, Havertown, Haverford",Pennsylvania suburbs
+9,Pennsylvania suburbs,31,39.9006,-75.4442,"Glen Mills, Media, Brookhaven",Pennsylvania suburbs
+10,Pennsylvania suburbs,36,40.106,-75.3853,"Norristown, Devon, Conshohocken",Pennsylvania suburbs
+11,Pennsylvania suburbs,19,40.1137,-75.1562,"Cheltenham, Ambler, Abington",Pennsylvania suburbs
+12,Pennsylvania suburbs,18,40.0067,-75.5526,"Malvern, West Chester, Paoli",Pennsylvania suburbs
+13,Pennsylvania suburbs,15,40.3035,-75.3052,"Chalfont, Harleysville, Telford",Pennsylvania suburbs
+14,Pennsylvania suburbs,7,40.1099,-74.9051,"Bensalem, Croydon, Levittown",Pennsylvania suburbs
+15,New Jersey,20,39.846,-75.0245,"Lawnside, Stratford, Blackwood",New Jersey
+16,New Jersey,20,39.7156,-75.0504,"Sicklerville, Glassboro, Swedesboro",New Jersey
+17,New Jersey,5,39.968,-74.808,Lumberton,New Jersey
+18,Delaware,26,39.5944,-75.7005,"Newark, Bear, Middletown",Delaware
+19,Delaware + Pennsylvania suburbs,20,39.7806,-75.4782,"Marcus Hook, Wilmington, Claymont",Delaware|Pennsylvania suburbs
+20,Pennsylvania suburbs,24,39.956,-75.262,Upper Darby,Pennsylvania suburbs
+21,Pennsylvania suburbs,20,39.9419,-75.3022,"Drexel Hill, Clifton Heights, Springfield",Pennsylvania suburbs
+22,Pennsylvania suburbs,29,39.9124,-75.2861,"Lansdowne, Ridley Park, Glenolden",Pennsylvania suburbs
